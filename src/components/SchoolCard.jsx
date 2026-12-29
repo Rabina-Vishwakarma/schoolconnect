@@ -2,7 +2,7 @@ function SchoolCard({ school, onSelect }) {
   return (
     <article className="card school-card h-100">
       <div className="card-photo">
-        <img src={school.image} alt={school.name} loading="lazy" />
+        <img src={school.image} alt={school.name} />
         <span className="board-tag">{school.board}</span>
       </div>
       <div className="card-body d-flex flex-column">
