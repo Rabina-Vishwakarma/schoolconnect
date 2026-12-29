@@ -45,4 +45,4 @@ app.post("/api/enquiries", async (req, res) => {
   res.status(201).json({ message: "Enquiry received" });
 });
 
-app.listen(5000, () => console.log("API running on http://localhost:5000"));
+app.listen(5000, () => console.log("API running on `${import.meta.env.VITE_API_URL}/api/schools`"));

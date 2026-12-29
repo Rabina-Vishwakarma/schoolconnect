@@ -15,7 +15,7 @@ function App() {
   const [schools, setSchools] = useState([]);
 
 useEffect(() => {
-  fetch("http://localhost:5000/api/schools")
+  fetch(`${import.meta.env.VITE_API_URL}/api/schools`)
     .then((res) => res.json())
     .then(setSchools)
     .catch(() => alert("Could not load schools. Is the backend running?"));
