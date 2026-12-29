@@ -8,7 +8,7 @@ const app = express();
 const client = new MongoClient(process.env.MONGODB_URI);
 const enquiries = client.db("schoolconnect").collection("enquiries");
 
-app.use(cors({ origin: "http://localhost:5173", "https://schoolconnect-gules.vercel.app" }));
+app.use(cors({ origin: ["http://localhost:5173", "https://schoolconnect-gules.vercel.app"] }));
 app.use(express.json());
 
 const schools = require("./schools");
