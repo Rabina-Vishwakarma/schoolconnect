@@ -8,7 +8,7 @@ const app = express();
 const client = new MongoClient(process.env.MONGODB_URI);
 const enquiries = client.db("schoolconnect").collection("enquiries");
 
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({ origin: "http://localhost:5173", "https://schoolconnect-gules.vercel.app" }));
 app.use(express.json());
 
 const schools = require("./schools");
@@ -45,4 +45,4 @@ app.post("/api/enquiries", async (req, res) => {
   res.status(201).json({ message: "Enquiry received" });
 });
 
-app.listen(5000, () => console.log("API running on `${import.meta.env.VITE_API_URL}/api/schools`"));
+app.listen(5000, () => console.log(`API running on ${process.env.VITE_API_URL}/api/schools`));
