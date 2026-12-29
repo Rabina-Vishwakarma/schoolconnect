@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Figtree:wght@400;600&display=swap");
+
+:root { --brand: #1f4d3f; --accent: #f2c14e; --paper: #f5f8f6; --ink: #17231f; }
+
+html { scroll-padding-top: 4rem; }
+body { font-family: "Figtree", sans-serif; background: var(--paper); color: var(--ink); }
+h1, h2, h3, .navbar-brand { font-family: "Bricolage Grotesque", sans-serif; }
+
+.site-nav { background: var(--brand); }
+.hero { background: var(--brand); color: #fff; padding: 4rem 0 5rem; border-bottom: 6px solid var(--accent); }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); max-width: 16ch; }
+.search-bar { max-width: 36rem; margin-top: 2rem; }
+
+.btn-accent { background: var(--accent); color: var(--ink); font-weight: 600; }
+.btn-accent:hover { background: #e0ae38; }
+.btn-brand, .btn-outline-brand:hover { background: var(--brand); color: #fff; }
+.btn-brand:hover { background: #173b30; color: #fff; }
+.btn-outline-brand { border-color: var(--brand); color: var(--brand); }
+
+.school-card { border: 1px solid #d5e0db; border-radius: 12px; }
+.board-tag { align-self: flex-start; background: var(--accent); padding: 0.15rem 0.6rem; border-radius: 4px; font-weight: 600; }
+.about { border-top: 1px solid #d5e0db; }
